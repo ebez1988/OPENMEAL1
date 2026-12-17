@@ -1,0 +1,1 @@
+# Contributing\n\n1. Open an issue describing the problem or proposed improvement.\n2. Fork the repo and create a focused branch.\n3. Add tests and documentation where relevant.\n4. Submit a pull request with a clear description.\n\nUse synthetic data in examples. Never commit personal, confidential, or identifiable beneficiary data.\n

@@ -1,0 +1,1 @@
+beneficiary_id,age_group,gender,disability_type,school_status,service_count\nSAMPLE001,6-10,Female,Locomotor,Enrolled,4\nSAMPLE002,11-14,Male,Intellectual,Enrolled,6\nSAMPLE003,6-10,Male,Visual,Not enrolled,3\nSAMPLE004,15-18,Female,Hearing,Enrolled,5\nSAMPLE005,11-14,Female,Locomotor,Enrolled,2\nSAMPLE006,6-10,Male,Intellectual,Enrolled,4\n

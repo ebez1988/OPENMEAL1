@@ -1,0 +1,1 @@
+# Code of Conduct\n\nBe respectful, constructive, inclusive, and welcoming. Harassment, discrimination, personal attacks, and sharing private information are not acceptable. Maintainers may remove content or restrict participation for violations.\n
